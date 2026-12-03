@@ -1,3 +1,13 @@
+test
+flights
+schools
+sports
+events
+hospitals
+news
+fitness
+jobs
+swimming
 kastamonu hava durumu
 inter
 italya kupası
@@ -88,13 +98,3 @@ borsa istanbul
 efeler belediyesi
 pavel durov
 juventus - venezia
-petrolspor
-üniversite
-marmarabirlik
-gümüş
-el salvador
-çağatay ulusoy
-erzurumspor - göztepe
-amed - rizespor
-50 euro
-uğur kaymaz
